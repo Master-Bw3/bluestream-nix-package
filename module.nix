@@ -13,7 +13,7 @@ in
     enable = lib.mkEnableOption "Enable Module";
     package = lib.mkPackageOption packages.${pkgs.system} "bluestream" { };
     env-path = lib.mkOption {
-      type = lib.types.string;
+      type = lib.types.str;
       default = "/var/lib/bluestream/.env";
       description = ".env file path";
     };
